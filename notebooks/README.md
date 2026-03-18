@@ -21,3 +21,5 @@ This folder contains example notebooks for running benchmarks.
 - [Dynamic circuits RB](dynamic_circuits_rb.ipynb): Example notebook for running dynamic circuits RB experiment.
 
 - [Layer Fidelity Placement](layer_fidelity_placement.ipynb): Example notebook of using layer fidelity to build an updated error map of the device that is more reflective of layered circuits. Also gives an example of a heuristic algorithm for finding the best N-qubit chain based on the error map.
+
+- [Quantum Reservoir Computing](quantum_reservoir_computing.ipynb): Step-by-step explanation of the driven-dissipative Hamiltonian quantum reservoir computing (QRC) model. Covers the full pipeline—input encoding via detuning modulation, time evolution, observable expectation-value feature maps, ridge-regression readout—illustrated with a concrete regression example. Also demonstrates and compares Hamiltonian encoding vs state encoding.
